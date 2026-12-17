@@ -24,7 +24,7 @@
 		<div class="gallery">
 			<c:forEach var="file" items="${applicationScope.fileMap }">
 		        <a href="<c:url value="/file/download?fileName=${file.key}"/>">
-		        	<img src="<c:url value="/resources/images/${file.key}"/>">
+					<img src="/upload-images/${file.key}">
 		        </a>
 			</c:forEach>
 		</div>
